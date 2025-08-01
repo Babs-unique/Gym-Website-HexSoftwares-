@@ -1,0 +1,826 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body,html{
+    overflow-x: hidden;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    user-select: none;
+    color: rgb(255, 255, 255);
+    scroll-behavior: smooth;
+}
+header{
+    position: fixed;
+    width: 100%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgba(0, 0, 0, 0.7);
+    -webkit-backdrop-filter: blur(5px);
+    color: wheat;
+    padding: 15px;
+    position: relative;
+    z-index: 999;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding: 20px 20px 50px 20px;
+    justify-content: space-evenly;
+    position: absolute;
+    background-color: black;
+    height: 100vh;
+    top: 9.5vh;
+    left: 0%;
+    width: 100vw;
+    transform: translateX(100%);
+    transition: all 1s ease-in;
+}
+.show-nav{
+    transform: translateX(0%);
+}
+.toggle .line1{
+    transform: rotate(45deg) translateX(35%);
+}
+.toggle .line2{
+    opacity: 0;
+}
+.toggle .line3{
+    transform: rotate(-45deg) translateX(35%);
+}
+.line1,
+.line3{
+    transition: all 10ms ease-in;
+}
+ul li{
+    list-style-type: none;
+}
+ul li>button{
+    padding: 10px 20px;
+}
+ul li>button>a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+ul li>a{
+    color: white;
+    text-decoration: none;
+    transition: all 1s ease;
+}
+ul li>a:hover{
+    border-bottom: 2px solid white;
+}
+ul li>button{
+    background-color: #1a1a1a;
+    border: 1px solid white;
+    padding: 10px 25px;
+}
+
+.burger{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.burger div{
+    width: 30px;
+    height: 3px;
+    background-color: white;
+}
+H1{
+    font-size: 36px;
+}
+section{
+    padding:20% 5% 5% 5% ;
+}
+.Hero{
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+    height: 100%;
+    color: white;
+    background:linear-gradient(135deg,#000000,#2e2e2e);
+}
+video{
+    object-fit: contain;
+    width: 100%;
+    border: 5px solid #2e2e2e;
+    border-radius: 10px;
+}
+.Hero p {
+    font-size: 14px;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 10px;
+
+}
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.hero-btn button,
+.experience-btn button,
+.elevate-btn button{
+    background-color: transparent;
+    padding: 12px 20px;
+    border: none;
+}
+.hero-btn button:first-child,
+.experience button:first-child{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+.hero-btn button:last-child,
+.experience button:last-child{
+    border: 1px solid rgb(255, 255, 255);
+    color: white;
+}
+.experience{
+    display: flex;
+    flex-direction: column-reverse;
+    background: linear-gradient(135deg,#000000,#2e2e2e);
+}
+.experience img{
+    width: 100%;
+}
+.experience h2{
+    text-align: center;
+}
+.experience-txt{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.experience p,
+.elevate-txt p{
+    font-size: 14px;
+}
+.elevate{
+    padding-top: 5%;
+    background:linear-gradient(135deg,#000000,#1a1a1a);
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+}
+.elevate-opt{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.elevate-btn{
+    display: flex;
+    gap: 10px;
+}
+.elevate-btn button{
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    border: 1px solid white;
+}
+.elevate-btn button:last-child{
+    background-color:transparent;
+    color: white;
+    border: 1px solid white;
+}
+.equipment img,
+.certified img,
+.fitness img{
+    width: 100%;
+}
+.certified img{
+    object-fit: cover;
+}
+.service{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background:linear-gradient(135deg,#000000,#1a1a1a);
+}
+.service-category{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+.service-category div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    padding-top: 24px;
+}
+.service-category button{
+    padding: 10px;
+    color: white;
+    background-color: transparent;
+    border: none;
+}
+.team{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: linear-gradient(135deg,#000000,#2e2e2e);
+}
+.team-members{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.member{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.member img{
+    object-fit: cover;
+}
+.hiring{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+.hiring button{
+    padding: 10px 15px;
+}
+.testimonials,
+.monials,
+.pricing{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: linear-gradient(135deg,#000000,#2e2e2e);
+}
+.people{
+    border: 1px solid rgb(255, 255, 255);
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.pricing-detail{
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 25px;
+}
+.pricing-amount{
+    border: 1px solid rgb(255, 255, 255);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.pricing-amount p{
+    font-size: 12px;
+}
+.amount,
+.plans-opt{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+.plans-opt div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.pricing-btn button{
+    width: 100%;
+    padding: 10px 15px;
+}
+.pricing-benefit{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.pricing-benefit p,
+.try-us p{
+    font-size: 13px;
+}
+.amount{
+    gap: 30px;
+}
+.hiring button,
+.pricing-btn button{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+.certified img{
+    height: 300px;
+}
+.try-us{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: linear-gradient(135deg,#000000,#2e2e2e);
+}
+.try-us-btn button{
+    padding: 10px 15px;
+    gap: 15px;
+}
+.try-us-btn button:first-child{
+    background-color: black;
+    border: none;
+    color: white;
+    border: 1px solid rgb(255, 255, 255);
+}
+.try-us-btn button:last-child{
+    background-color: transparent;
+    border: 1px solid rgb(255, 255, 255);
+    color: white;
+}
+.subscribe{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: linear-gradient(135deg,#000000,#2e2e2e);
+}
+.subscribe-info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.subscribe-email input,
+.subscribe-email button{
+    padding: 10px 15px;
+}
+.subscribe-email button{
+    background-color: black;
+    color: white;
+    border: 1px solid rgb(255, 255, 255);
+}
+.subscribe-info div>p{
+    font-size: 12px;
+}
+.opt div{
+    display: flex;
+    flex-direction: row;
+}
+footer{
+    border: 1px solid 
+    black;
+    padding: 5%;
+    background:linear-gradient(135deg,#000000,#1a1a1a);
+}
+.contact h3{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.contact-us{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact-links,
+.contact-links div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.contact-links p a{
+    text-decoration: none;
+    color: white;
+}
+.contact-details{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+.contact-details div p{
+    font-weight:800;
+    font-size: 16px;
+}
+
+@media (min-width:768px) and (max-width:1023px) {
+    nav{
+        background-color: rgb(0, 0, 0);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        position: fixed;
+        width: 100%;
+       /*  padding-left: 20%; */
+    }
+    nav h3{
+        display: block;
+        color: rgb(255, 255, 255);
+    }
+    .burger{
+        display: none;
+    }
+    ul{
+        position: static;
+        transform: none;
+        flex-direction: row;
+        justify-content: flex-end;
+        background-color: transparent;
+        height: auto;
+        width: auto;
+        padding: 0;
+    }
+    .show-nav{
+        transform: none;
+    }
+    .Hero{
+        background:linear-gradient(135deg,#000000,#1a1a1a);
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding-top:15% ;
+    }
+    section{
+        padding: 5%;
+    }
+    .hero{
+        display: flex;
+        flex-direction: row;
+        color: white;
+        gap: 10px;
+    }
+    video{
+        width: 100%;
+        margin: 0 auto;
+    }
+    .experience{
+        display: flex;
+        flex-direction: row;
+        height: 100vh;
+        padding-top: 5%;
+        gap: 20px;
+        align-items: center;
+        color: white;
+        background: linear-gradient(135deg,#000000,#2e2e2e);
+    }
+    .experience-txt{
+        display: flex;
+        align-items: flex-start;
+    }
+    .experience-txt h2{
+        text-align: start;
+    }
+    .elevate{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        height: 100vh;
+        background: linear-gradient(135deg,#000000, #8b00);
+   /*      padding-top: 5%; */
+        justify-content: center;
+        background-color: #2e2e2e;
+        color: white;
+    }
+    .elevate-txt{
+        display: flex;
+        flex-direction: column;
+        gap:5px;
+        width: 70%;
+    }
+    .elevate-opt{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 15px;
+        
+    }
+    
+    .elevate-opt div img{
+        min-height: 200px;
+    }
+    .elevate-opt h3{
+        font-size: 18px;
+    }
+    .elevate-opt p{
+        font-size: 12px;
+    }
+    .certified img{
+        object-fit: cover;
+        height: 150px;
+    }
+    .service{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        background:linear-gradient(135deg,#000000,#1a1a1a);
+    }
+    .service h3:first-child{
+        text-align: center;
+        width: 50%;
+        margin: 0 auto;
+    }
+    .service-category{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+    .service-category div{
+        padding: 10px;
+    }
+    .service-category h3{
+        font-size: 16px;
+    }
+    .service-category p{
+        font-size: 14px;
+    }
+    .service-category button{
+        color: rgb(255, 255, 255);
+    }
+    .team{
+        gap: 30px;
+        background: linear-gradient(135deg,#000000,#2e2e2e);
+    }
+    .team-members{
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+    }
+    .team-members p{
+        font-size: 12px;
+    }
+    .monials{
+        display:grid;
+        grid-template-columns: 33% 33% 33%;
+        gap: 10px;
+    }
+    .testimonials{
+        display: flex;
+        place-content: center;
+        height: 100vh;
+        text-align: center;
+    }
+    .testimonial-txt{
+        text-align: center;
+    }
+    .pricing{
+        gap: 50px;
+        height: 100%;
+        background: linear-gradient(135deg,#000000,#2e2e2e);
+    }
+    .pricing div:first-child p{
+        font-size: 12px;
+    }
+    .pricing-detail{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        gap: 15px;
+        align-items: center;
+    }
+    .pricing-amount{
+        width: 50%;
+    }
+    .try-us{
+        height: 100%;
+        margin: 0;
+        gap:15px;
+        background: linear-gradient(135deg,#000000,#2e2e2e);
+    }
+    .subscribe{
+        background: linear-gradient(135deg,#000000,#2e2e2e);
+    }
+    .subscribe-email button{
+        border: 1px solid rgb(255, 255, 255);
+    }
+    .contact-us{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .contact-links{
+        display: flex;
+        gap: 40px;
+        flex-direction: row;
+    }
+    .contact-links div{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+@media (min-width:1024px) and (max-width:1440px) {
+    nav{
+        background-color: rgb(0, 0, 0);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        position: fixed;
+        width: 100%;
+    }
+    nav h3{
+        display: block;
+        color: white;
+    }
+    .burger{
+        display: none;
+    }
+    ul{
+        position: static;
+        transform: none;
+        flex-direction: row;
+        justify-content: flex-end;
+        background-color: transparent;
+        height: auto;
+        width: auto;
+        padding: 0;
+    }
+    .show-nav{
+        transform: none;
+    }
+    .Hero{
+        background:linear-gradient(135deg,#000000,#1a1a1a);
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding-top: 15%;
+        gap:40px;
+    }
+    .hero{
+        display: flex;
+        flex-direction: row;
+        color: white;
+        gap: 40px;
+        padding: 0;
+    }
+    section{
+        padding: 5%;
+    }
+    .hero h1{
+        font-size: 32px;
+    }
+    .hero-text{
+        width: 70%;
+    }
+    .hero-text p{
+        font-size: 18px;
+    }
+    .experience{
+        display: flex;
+        flex-direction: row;
+        height: 100vh;
+        padding-top: 5%;
+        gap: 20px;
+        align-items: center;
+        color: white;
+    }
+    .experience-txt{
+        display: flex;
+        align-items: flex-start;
+    }
+    .experience-txt p{
+        font-size: 18px;
+    }
+    .experience-btn,
+    .elevate-btn{
+        display: flex;
+        gap: 10px;
+    }
+    .experience-btn button,
+    .elevate-btn button{
+        padding: 20px 40px;
+        font-size: 14px;
+    }
+    .elevate{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        height: 100vh;
+   /*      padding-top: 5%; */
+        justify-content: center;
+        background-color: #2e2e2e;
+        color: white;
+    }
+    .elevate-opt{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 15px;
+    }
+    .elevate-opt div img{
+        min-height: 250px;
+    }
+    .elevate-txt{
+        width: 70%;
+    }
+    .elevate-txt h5{
+        font-size: 18px;
+    }
+    .elevate-txt h3{
+        font-size: 32px;
+    }
+    .elevate-txt p{
+        font-size: 16px;
+    }
+    .service{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+    .service h3:first-child{
+        font-size: 32px;
+        text-align: center;
+        width: 70%;
+    }
+    .service-category{
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .service-category div{
+        padding: 10px;
+    }
+    .certified img{
+        object-fit: cover;
+        max-height: 200px;
+    }
+    .team{
+        gap: 30px;
+    }
+    .team h5{
+        font-size: 16px;
+    }
+    .team h3{
+        font-size: 28px;
+    }
+    .team-members{
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+    }
+    .monials{
+        display:grid;
+        grid-template-columns: 33% 33% 33%;
+        gap: 10px;
+    }
+    .testimonials{
+        display: flex;
+        place-content: center;
+        height: 100vh;
+    }
+    .testimonial-txt{
+        text-align: center;
+    }
+    
+    .pricing{
+        gap: 50px;
+        height: 100%;
+        background: linear-gradient(135deg,#000000,#2e2e2e);
+    }
+    .pricing div:first-child p{
+        font-size: 12px;
+    }
+    .pricing-detail{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        gap: 15px;
+        align-items: center;
+    }
+    .pricing-amount{
+        width: 50%;
+    }
+    .subscribe-email input{
+        width: 50%;
+    }
+    .subscribe-email button{
+        padding: 12px 30px;
+    }
+    .try-us{
+        gap: 30px;
+    }
+    .contact-us{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .contact-links{
+        display: flex;
+        flex-direction: row;
+        gap: 40px;
+    }
+    .contact-links div{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+}
